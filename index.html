@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=>>, initial-scale=1.0">
+    <title>Document</title>
+    
+    <style>
+        table,td,tr,th{
+            border: 1px solid pink;
+            border-collapse: collapse;
+        
+        }
+    </style>
+</head>
+<body>
+     <form id="formulario">
+      <input
+        type="text"
+        name="Nome"
+        id="Nome"
+        required
+        placeholder="Nome do Aluno"
+      />
+      <input
+        type="text"
+        name="Rm"
+        id="Rm"
+        required
+        placeholder="Rm do Aluno"
+      />
+      <input
+        type="text"
+        name="Idade"
+        id="Idade"
+        required
+        placeholder="Idade do Aluno"
+      />
+      <button>CADASTRAR</button>
+    </form>
+    <table>
+      <thead>
+        <tr>
+          <th>nome</th>
+          <th>Rm</th>
+          <th>Idade</th>
+        </tr>
+      </thead>
+      <tbody id="corpo_tabela">
+        <tr>
+        </tr>
+      </tbody>
+    </table>
+    <script src="script.js"></script>
+  </body>
+</html>
